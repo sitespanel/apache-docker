@@ -8,7 +8,7 @@ For the SitesPanel maintainers. How the image is built is in [BUILD.md](BUILD.md
 |---|---|---|
 | Visibility | public | free Actions minutes and a free public package |
 | Default branch | `main` | the workflows publish only from `main` |
-| Ruleset on `main` | pull request required, 1 approving review from code owners, conversations resolved, status check `checks` required and up to date (it passes only when `lint` and every image build passed); organisation owners may merge their own pull request without a second reviewer, never push directly, linear history, no force push, no deletion | nothing reaches the published image without review and a passing scan |
+| Ruleset on `main` | pull request required, no approving review (one maintainer: the required `checks` job is the gate; an organisation admin may merge a pull request by bypass), conversations resolved, status check `checks` required and up to date (it passes only when `lint` and every image build passed); organisation owners may merge their own pull request without a second reviewer, never push directly, linear history, no force push, no deletion | nothing reaches the published image without review and a passing scan |
 | Actions, workflow permissions | read repository contents by default; workflows may not approve pull requests | each workflow asks for the write permissions it needs |
 | Actions, allowed actions | GitHub-owned, verified creators, and `aquasecurity/*`, `ossf/*` (all pinned by commit) | the smallest set the workflows use |
 | Code security | secret scanning, push protection, Dependabot alerts, Dependabot security updates, private vulnerability reporting: all on | leaked tokens are blocked, and SECURITY.md's report link works |
