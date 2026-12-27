@@ -7,7 +7,7 @@ assignees: ''
 ---
 
 **Image tag(s) affected**
-<!-- e.g. ghcr.io/sitespanel/apache:2.4.71 or ghcr.io/sitespanel/apache:2.4.71-origin.
+<!-- e.g. ghcr.io/sitespanel/apache:2.4.72 or ghcr.io/sitespanel/apache:2.4.72-origin.
      The two tags load different module sets, so please say which. -->
 
 **Describe the bug**
